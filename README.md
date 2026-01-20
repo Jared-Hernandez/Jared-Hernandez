@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @Jared-Hernandez
-- 👀 I’m interested in cybersecurity
-- 🌱 I’m currently learning C++ and python.
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+- 👀 I’m interested in cybersecurity,
+- 🌱 I’m currently working on C and python.
+- 📫 reach me via email, hernandezjared386@gmail.com
 
 <!---
 Jared-Hernandez/Jared-Hernandez is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
