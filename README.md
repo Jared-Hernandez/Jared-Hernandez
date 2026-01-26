@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Jared-Hernandez
-- 👀 I’m interested in cybersecurity,
-- 🌱 I’m currently working on C and python.
+- 👀 I’m interested in Software Engineering, DevOps Engineering and development, as well as Data Science and data sets
+- 🌱 I’m currently working on C and python certifications.
 - 📫 reach me via email, hernandezjared386@gmail.com
 
 <!---
